@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aiourway.github.io/Afterown/sitemap.xml
